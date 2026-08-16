@@ -1,0 +1,1589 @@
+```html
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ANRA GROUP — Villa & Greenland</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root{
+    --yellow:#d8ad42;
+    --yellow-light:#f0cf73;
+    --black:#171717;
+    --dark:#222;
+    --gray:#777;
+    --light:#f5f4f0;
+    --white:#fff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",Arial,sans-serif;
+    color:var(--black);
+    background:var(--white);
+    overflow-x:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+img,video{
+    display:block;
+    max-width:100%;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+
+    height:78px;
+    padding:0 5%;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    background:rgba(255,255,255,.93);
+    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid #e8e8e8;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-mark{
+    width:43px;
+    height:43px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:var(--yellow);
+    color:white;
+
+    font-family:"Playfair Display",serif;
+    font-size:22px;
+    font-weight:700;
+}
+
+.logo-text strong{
+    display:block;
+    font-size:20px;
+    letter-spacing:3px;
+}
+
+.logo-text span{
+    display:block;
+    margin-top:2px;
+    color:#888;
+    font-size:9px;
+    letter-spacing:3px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:27px;
+}
+
+nav a{
+    font-size:13px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--yellow);
+}
+
+.header-contact{
+    padding:12px 20px;
+    background:var(--black);
+    color:white;
+    border-radius:3px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    padding:150px 7% 90px;
+
+    display:flex;
+    align-items:center;
+
+    position:relative;
+
+    background:
+        linear-gradient(90deg,
+        rgba(0,0,0,.72),
+        rgba(0,0,0,.25)),
+        url("images/1.jpg") center/cover no-repeat;
+
+    color:white;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero-label{
+    color:var(--yellow-light);
+    font-size:12px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(48px,8vw,100px);
+    line-height:.95;
+    font-weight:600;
+}
+
+.hero h1 span{
+    color:var(--yellow-light);
+}
+
+.hero p{
+    max-width:650px;
+    margin-top:28px;
+
+    color:#eee;
+    font-size:17px;
+    line-height:1.8;
+}
+
+.hero-buttons{
+    margin-top:35px;
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:15px 25px;
+
+    border-radius:3px;
+    font-size:13px;
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.btn-yellow{
+    background:var(--yellow);
+    color:white;
+}
+
+.btn-yellow:hover{
+    background:var(--yellow-light);
+    transform:translateY(-3px);
+}
+
+.btn-white{
+    border:1px solid white;
+    color:white;
+}
+
+.btn-white:hover{
+    background:white;
+    color:var(--black);
+}
+
+/* ================= GENERAL ================= */
+
+.section{
+    padding:110px 7%;
+}
+
+.section-light{
+    background:#fff;
+}
+
+.section-gray{
+    background:var(--light);
+}
+
+.section-dark{
+    background:#1c1c1c;
+    color:white;
+}
+
+.heading{
+    max-width:850px;
+    margin:0 auto 60px;
+    text-align:center;
+}
+
+.heading small{
+    color:var(--yellow);
+    letter-spacing:4px;
+    font-size:11px;
+    font-weight:700;
+}
+
+.heading h2{
+    margin-top:13px;
+    font-family:"Playfair Display",serif;
+    font-size:clamp(38px,5vw,65px);
+    line-height:1;
+}
+
+.heading p{
+    margin-top:18px;
+    color:#777;
+    line-height:1.8;
+}
+
+.dark-heading p{
+    color:#aaa;
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.intro-image{
+    height:570px;
+    overflow:hidden;
+}
+
+.intro-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.7s;
+}
+
+.intro-image:hover img{
+    transform:scale(1.04);
+}
+
+.intro-text small{
+    color:var(--yellow);
+    font-size:11px;
+    letter-spacing:4px;
+    font-weight:700;
+}
+
+.intro-text h3{
+    margin:15px 0 20px;
+
+    font-family:"Playfair Display",serif;
+    font-size:43px;
+    line-height:1.05;
+}
+
+.intro-text p{
+    color:#666;
+    line-height:1.9;
+    font-size:16px;
+}
+
+.stats{
+    margin-top:35px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.stat{
+    border-top:2px solid var(--yellow);
+    padding-top:15px;
+}
+
+.stat strong{
+    display:block;
+    font-size:27px;
+}
+
+.stat span{
+    color:#888;
+    font-size:12px;
+}
+
+/* ================= DIRECTIONS ================= */
+
+.direction-grid{
+    max-width:1250px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.direction{
+    min-height:500px;
+    padding:45px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+
+    color:white;
+
+    position:relative;
+    overflow:hidden;
+
+    background:#222;
+}
+
+.direction::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        transparent 25%,
+        rgba(0,0,0,.82)
+    );
+
+    z-index:1;
+}
+
+.direction img{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    transition:.7s;
+}
+
+.direction:hover img{
+    transform:scale(1.06);
+}
+
+.direction-content{
+    position:relative;
+    z-index:2;
+}
+
+.direction-number{
+    color:var(--yellow-light);
+    font-size:12px;
+    letter-spacing:3px;
+}
+
+.direction h3{
+    margin:10px 0;
+    font-family:"Playfair Display",serif;
+    font-size:42px;
+}
+
+.direction p{
+    max-width:500px;
+    color:#ddd;
+    line-height:1.7;
+}
+
+.direction-link{
+    display:inline-block;
+    margin-top:20px;
+    color:var(--yellow-light);
+    font-weight:700;
+    font-size:13px;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    max-width:1250px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.service{
+    padding:32px 25px;
+    min-height:260px;
+
+    border:1px solid #e7e7e7;
+    background:white;
+
+    transition:.35s;
+}
+
+.service:hover{
+    transform:translateY(-7px);
+    border-color:var(--yellow);
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.service-number{
+    color:var(--yellow);
+    font-size:12px;
+    font-weight:700;
+}
+
+.service h3{
+    margin:28px 0 13px;
+    font-size:20px;
+}
+
+.service p{
+    color:#777;
+    font-size:14px;
+    line-height:1.7;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    max-width:1400px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+}
+
+.gallery-item{
+    height:320px;
+    overflow:hidden;
+    background:#ddd;
+}
+
+.gallery-item:nth-child(4n+1){
+    height:400px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.7s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.06);
+}
+
+/* ================= VIDEO ================= */
+
+.video-feature{
+    max-width:1250px;
+    height:650px;
+    margin:auto;
+
+    position:relative;
+    overflow:hidden;
+
+    background:#111;
+}
+
+.video-feature video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.video-caption{
+    position:absolute;
+    left:45px;
+    bottom:40px;
+    z-index:2;
+}
+
+.video-caption h3{
+    font-family:"Playfair Display",serif;
+    font-size:45px;
+}
+
+.video-caption p{
+    margin-top:8px;
+    color:#ddd;
+}
+
+.video-grid{
+    max-width:1250px;
+    margin:20px auto 0;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.video-card{
+    height:260px;
+    overflow:hidden;
+    background:#111;
+}
+
+.video-card video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* ================= CATALOG ================= */
+
+.catalog-section{
+    background:#f3f2ee;
+}
+
+.catalog{
+    max-width:1100px;
+    margin:0 auto 70px;
+}
+
+.catalog:last-child{
+    margin-bottom:0;
+}
+
+.catalog-head{
+    margin-bottom:25px;
+}
+
+.catalog-head small{
+    color:var(--yellow);
+    letter-spacing:4px;
+    font-size:11px;
+    font-weight:700;
+}
+
+.catalog-head h3{
+    margin-top:10px;
+    font-family:"Playfair Display",serif;
+    font-size:40px;
+}
+
+.catalog-frame{
+    width:100%;
+    height:800px;
+
+    border:1px solid #ddd;
+    background:white;
+}
+
+.catalog-frame iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    max-width:1100px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+}
+
+.contact h2{
+    font-family:"Playfair Display",serif;
+    font-size:55px;
+    line-height:1;
+}
+
+.contact-intro{
+    margin-top:20px;
+    color:#888;
+    line-height:1.8;
+}
+
+.contact-info{
+    margin-top:30px;
+}
+
+.contact-row{
+    padding:18px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.contact-row small{
+    display:block;
+    margin-bottom:5px;
+    color:var(--yellow);
+    letter-spacing:2px;
+    font-size:10px;
+    font-weight:700;
+}
+
+.contact-row a,
+.contact-row span{
+    font-size:16px;
+}
+
+.social{
+    margin-top:30px;
+    display:flex;
+    gap:12px;
+}
+
+.social a{
+    padding:12px 20px;
+    border:1px solid #ccc;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:var(--black);
+    color:white;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    padding:55px 7% 30px;
+    background:#151515;
+    color:white;
+}
+
+.footer-grid{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1.2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-brand strong{
+    font-family:"Playfair Display",serif;
+    font-size:35px;
+}
+
+.footer-brand p{
+    margin-top:15px;
+    color:#999;
+    line-height:1.7;
+    max-width:350px;
+}
+
+footer h4{
+    color:var(--yellow-light);
+    margin-bottom:18px;
+}
+
+footer .footer-item{
+    color:#aaa;
+    margin:9px 0;
+    line-height:1.6;
+}
+
+.copyright{
+    max-width:1200px;
+    margin:45px auto 0;
+    padding-top:20px;
+
+    border-top:1px solid #333;
+
+    color:#666;
+    font-size:11px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:1050px){
+
+    nav{
+        display:none;
+    }
+
+    .services{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .video-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:700px){
+
+    header{
+        height:68px;
+        padding:0 5%;
+    }
+
+    .logo-mark{
+        width:37px;
+        height:37px;
+    }
+
+    .logo-text strong{
+        font-size:16px;
+    }
+
+    .header-contact{
+        padding:10px 13px;
+        font-size:11px;
+    }
+
+    .hero{
+        min-height:90vh;
+        padding:120px 6% 70px;
+    }
+
+    .hero h1{
+        font-size:53px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .section{
+        padding:75px 5%;
+    }
+
+    .intro{
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .intro-image{
+        height:430px;
+    }
+
+    .intro-text h3{
+        font-size:37px;
+    }
+
+    .stats{
+        grid-template-columns:1fr 1fr 1fr;
+    }
+
+    .stat strong{
+        font-size:21px;
+    }
+
+    .direction-grid{
+        grid-template-columns:1fr;
+    }
+
+    .direction{
+        min-height:440px;
+        padding:30px;
+    }
+
+    .direction h3{
+        font-size:37px;
+    }
+
+    .services{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    .gallery-item,
+    .gallery-item:nth-child(4n+1){
+        height:430px;
+    }
+
+    .video-feature{
+        height:480px;
+    }
+
+    .video-caption{
+        left:25px;
+        bottom:25px;
+    }
+
+    .video-caption h3{
+        font-size:34px;
+    }
+
+    .video-grid{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    .video-card{
+        height:400px;
+    }
+
+    .catalog-frame{
+        height:600px;
+    }
+
+    .catalog-head h3{
+        font-size:34px;
+    }
+
+    .contact{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .contact h2{
+        font-size:43px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <a href="#home" class="logo">
+        <div class="logo-mark">A</div>
+
+        <div class="logo-text">
+            <strong>ANRA</strong>
+            <span>GROUP</span>
+        </div>
+    </a>
+
+    <nav>
+        <a href="#about">Haqqımızda</a>
+        <a href="#villa">ANRA VILLA</a>
+        <a href="#greenland">GREENLAND</a>
+        <a href="#gallery">Layihələr</a>
+        <a href="#catalogs">Kataloqlar</a>
+        <a href="#contact">Əlaqə</a>
+    </nav>
+
+    <a class="header-contact"
+       href="tel:+994512144545">
+        Əlaqə
+    </a>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            ANRA GROUP • VILLA • GREENLAND
+        </div>
+
+        <h1>
+            Xəyal etdiyiniz<br>
+            <span>məkan.</span>
+        </h1>
+
+        <p>
+            Memarlıq, tikinti, interyer, landşaft və yaşıllaşdırmanı
+            birləşdirərək müasir və keyfiyyətli yaşam məkanları yaradırıq.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#villa" class="btn btn-yellow">
+                ANRA VILLA
+            </a>
+
+            <a href="#greenland" class="btn btn-white">
+                ANRA GREENLAND
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section section-light" id="about">
+
+    <div class="intro">
+
+        <div class="intro-image">
+            <img src="images/2.jpg" alt="ANRA">
+        </div>
+
+        <div class="intro-text">
+
+            <small>ANRA GROUP</small>
+
+            <h3>
+                Məkanınızı xəyal etdiyiniz kimi yaradırıq.
+            </h3>
+
+            <p>
+                ANRA VILLA layihələndirmədən tikintiyə, təmirdən
+                son toxunuşlara qədər layihənin bütün mərhələlərini
+                həyata keçirir. ANRA GREENLAND isə landşaft dizaynı,
+                yaşıllaşdırma, dekorativ bitkilər və avtomatik suvarma
+                sistemləri üzrə xidmətlər təqdim edir.
+            </p>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <strong>01</strong>
+                    <span>VILLA</span>
+                </div>
+
+                <div class="stat">
+                    <strong>02</strong>
+                    <span>GREENLAND</span>
+                </div>
+
+                <div class="stat">
+                    <strong>∞</strong>
+                    <span>DETALLAR</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DIRECTIONS -->
+
+<section class="section section-gray">
+
+    <div class="heading">
+
+        <small>İki istiqamət</small>
+
+        <h2>ANRA Group</h2>
+
+        <p>
+            Tikintidən yaşıllığa qədər bütün məkanın harmoniyası.
+        </p>
+
+    </div>
+
+    <div class="direction-grid">
+
+        <article class="direction" id="villa">
+
+            <img src="images/3.jpg" alt="ANRA VILLA">
+
+            <div class="direction-content">
+
+                <div class="direction-number">01 / VILLA</div>
+
+                <h3>ANRA VILLA</h3>
+
+                <p>
+                    Memarlıq, tikinti, təmir, interyer və
+                    eksteryer dizaynı.
+                </p>
+
+                <a href="#villa-services" class="direction-link">
+                    Ətraflı ↓
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <article class="direction" id="greenland">
+
+            <img src="images/4.jpg" alt="ANRA GREENLAND">
+
+            <div class="direction-content">
+
+                <div class="direction-number">02 / GREENLAND</div>
+
+                <h3>ANRA GREENLAND</h3>
+
+                <p>
+                    Landşaft dizaynı, yaşıllaşdırma, dekorativ
+                    bitkilər və avtomatik suvarma.
+                </p>
+
+                <a href="#greenland-services" class="direction-link">
+                    Ətraflı ↓
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- VILLA SERVICES -->
+
+<section class="section section-light" id="villa-services">
+
+    <div class="heading">
+
+        <small>ANRA VILLA</small>
+
+        <h2>Xəyal etdiyiniz ev.</h2>
+
+        <p>
+            Layihələndirmədən son toxunuşlara qədər.
+        </p>
+
+    </div>
+
+    <div class="services">
+
+        <div class="service">
+            <span class="service-number">01</span>
+            <h3>Layihələndirmə</h3>
+            <p>
+                Memarlıq və məkanın konseptual həlli.
+            </p>
+        </div>
+
+        <div class="service">
+            <span class="service-number">02</span>
+            <h3>Tikinti</h3>
+            <p>
+                Layihənin tikinti mərhələlərinin həyata keçirilməsi.
+            </p>
+        </div>
+
+        <div class="service">
+            <span class="service-number">03</span>
+            <h3>İnteryer</h3>
+            <p>
+                Rənglər, teksturalar və detallarla fərqli atmosfer.
+            </p>
+        </div>
+
+        <div class="service">
+            <span class="service-number">04</span>
+            <h3>Eksteryer</h3>
+            <p>
+                Fasad, həyət, daş və xüsusi işıqlandırma.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GREENLAND SERVICES -->
+
+<section class="section section-gray" id="greenland-services">
+
+    <div class="heading">
+
+        <small>ANRA GREENLAND</small>
+
+        <h2>Lüksün təbiətlə harmoniyası.</h2>
+
+        <p>
+            Məkanlarınıza estetik və harmonik görünüş qazandırırıq.
+        </p>
+
+    </div>
+
+    <div class="services">
+
+        <div class="service">
+            <span class="service-number">01</span>
+            <h3>Landşaft dizaynı</h3>
+            <p>
+                Landşaftın layihələndirilməsi və dizaynı.
+            </p>
+        </div>
+
+        <div class="service">
+            <span class="service-number">02</span>
+            <h3>Yaşıllaşdırma</h3>
+            <p>
+                Ərazilərin yaşıllaşdırılması və abadlaşdırılması.
+            </p>
+        </div>
+
+        <div class="service">
+            <span class="service-number">03</span>
+            <h3>Dekorativ bitkilər</h3>
+            <p>
+                Dekorativ bitkilərin seçilməsi və əkilməsi.
+            </p>
+        </div>
+
+        <div class="service">
+            <span class="service-number">04</span>
+            <h3>Avtomatik suvarma</h3>
+            <p>
+                Peşəkar layihələndirmə və avtomatik suvarma
+                sistemlərinin quraşdırılması.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="section section-light" id="gallery">
+
+    <div class="heading">
+
+        <small>Portfolio</small>
+
+        <h2>Seçilmiş layihələr</h2>
+
+        <p>
+            ANRA VILLA və ANRA GREENLAND üçün seçilmiş
+            memarlıq və landşaft nümunələri.
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <img src="images/1.jpg" alt="ANRA Project 1">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/2.jpg" alt="ANRA Project 2">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/3.jpg" alt="ANRA Project 3">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/4.jpg" alt="ANRA Project 4">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/5.jpg" alt="ANRA Project 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/6.jpg" alt="ANRA Project 6">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/7.jpg" alt="ANRA Project 7">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/8.jpg" alt="ANRA Project 8">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/9.jpg" alt="ANRA Project 9">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/10.jpg" alt="ANRA Project 10">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/11.jpg" alt="ANRA Project 11">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/12.jpg" alt="ANRA Project 12">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/13.jpg" alt="ANRA Project 13">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/14.jpg" alt="ANRA Project 14">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/15.jpg" alt="ANRA Project 15">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/16.jpg" alt="ANRA Project 16">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VIDEOS -->
+
+<section class="section section-dark" id="videos">
+
+    <div class="heading dark-heading">
+
+        <small>ANRA VISUAL</small>
+
+        <h2>Layihələrə başqa tərəfdən baxın.</h2>
+
+        <p>
+            Villa, memarlıq və landşaft atmosferini videolarda kəşf edin.
+        </p>
+
+    </div>
+
+
+    <div class="video-feature">
+
+        <video autoplay muted loop playsinline controls>
+            <source src="images/video1.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-caption">
+
+            <h3>Architecture & Nature</h3>
+
+            <p>ANRA VILLA × ANRA GREENLAND</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="video-grid">
+
+        <div class="video-card">
+            <video muted loop playsinline controls>
+                <source src="images/video2.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-card">
+            <video muted loop playsinline controls>
+                <source src="images/video3.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-card">
+            <video muted loop playsinline controls>
+                <source src="images/video4.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-card">
+            <video muted loop playsinline controls>
+                <source src="images/video5.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CATALOGS -->
+
+<section class="section catalog-section" id="catalogs">
+
+    <div class="heading">
+
+        <small>ANRA CATALOGS</small>
+
+        <h2>Bizim kataloqlarımız</h2>
+
+        <p>
+            ANRA VILLA və ANRA GREENLAND haqqında ətraflı məlumat.
+        </p>
+
+    </div>
+
+
+    <!-- VILLA PDF -->
+
+    <div class="catalog">
+
+        <div class="catalog-head">
+
+            <small>01 / ANRA VILLA</small>
+
+            <h3>Villa kataloqu</h3>
+
+        </div>
+
+        <div class="catalog-frame">
+
+            <iframe
+                src="villa.pdf"
+                title="ANRA VILLA Catalog">
+            </iframe>
+
+        </div>
+
+    </div>
+
+
+    <!-- GREENLAND PDF -->
+
+    <div class="catalog">
+
+        <div class="catalog-head">
+
+            <small>02 / ANRA GREENLAND</small>
+
+            <h3>Greenland kataloqu</h3>
+
+        </div>
+
+        <div class="catalog-frame">
+
+            <iframe
+                src="greenland.pdf"
+                title="ANRA GREENLAND Catalog">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section section-light" id="contact">
+
+    <div class="contact">
+
+        <div>
+
+            <h2>
+                Layihənizi<br>
+                birlikdə yaradaq.
+            </h2>
+
+            <p class="contact-intro">
+                Ətraflı məlumat və əməkdaşlıq üçün bizimlə əlaqə saxlayın.
+            </p>
+
+            <div class="social">
+
+                <!-- INSTAGRAM LINKINI BURAYA QOY -->
+                <a href="#" target="_blank">
+                    Instagram
+                </a>
+
+                <a
+                    href="https://wa.me/994512144545"
+                    target="_blank">
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-info">
+
+            <div class="contact-row">
+
+                <small>BAKI OFİSİ</small>
+
+                <span>
+                    Qala qəsəbəsi, 3 nömrəli zeytun plantiyası, m3
+                </span>
+
+            </div>
+
+
+            <div class="contact-row">
+
+                <small>TELEFON</small>
+
+                <a href="tel:+994512144545">
+                    +994 51 214 45 45
+                </a>
+
+                <br>
+
+                <a href="tel:+994104144545">
+                    +994 10 414 45 45
+                </a>
+
+            </div>
+
+
+            <div class="contact-row">
+
+                <small>ÇİN OFİSİ</small>
+
+                <span>
+                    Otaq 811, 8-ci mərtəbə, Weiye Binası,
+                    No 288, Şanqçen prospekti, Futian küçəsi,
+                    Yivu şəhəri, Zhejiang əyaləti, Çin.
+                </span>
+
+            </div>
+
+
+            <div class="contact-row">
+
+                <small>ÇİN ZAVODU</small>
+
+                <span>
+                    Jiliang prospekti, Zengdu rayonu,
+                    Suizhou şəhəri, Hubei əyaləti, Çin.
+                </span>
+
+            </div>
+
+
+            <div class="contact-row">
+
+                <small>ÇİN TELEFON</small>
+
+                <a href="tel:+8619302144545">
+                    +86 193 0214 4545
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <strong>ANRA GROUP</strong>
+
+            <p>
+                VILLA • GREENLAND
+                <br>
+                Memarlıq, tikinti, interyer, eksteryer,
+                landşaft və yaşıllaşdırma.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4>ANRA VILLA</h4>
+
+            <div class="footer-item">
+                Memarlıq
+            </div>
+
+            <div class="footer-item">
+                Tikinti
+            </div>
+
+            <div class="footer-item">
+                İnteryer
+            </div>
+
+            <div class="footer-item">
+                Eksteryer
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h4>ANRA GREENLAND</h4>
+
+            <div class="footer-item">
+                Landşaft dizaynı
+            </div>
+
+            <div class="footer-item">
+                Yaşıllaşdırma
+            </div>
+
+            <div class="footer-item">
+                Dekorativ bitkilər
+            </div>
+
+            <div class="footer-item">
+                Avtomatik suvarma
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 ANRA GROUP. Bütün hüquqlar qorunur.
+
+    </div>
+
+</footer>
+
+</body>
+</html>
+```
